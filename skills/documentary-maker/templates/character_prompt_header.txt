@@ -1,0 +1,50 @@
+################  STRICT RULES - READ FIRST AND FOLLOW EXACTLY  ################
+THIS IS AN AUTOMATIC BATCH JOB. I AM NOT AT MY COMPUTER. I WILL NOT REPLY.
+Below are {N} image prompts. I have ALREADY read and approved ALL of them.
+My ONE instruction for this whole chat is: generate ALL {N} images, now.
+
+RULE 1 - NEVER ASK ME ANYTHING. No approval, no "Shall I continue?", no "Type continue".
+RULE 2 - NEVER STOP AFTER ONE IMAGE. As soon as one image is done, call the image tool
+   AGAIN for the next id, in the SAME reply, until the last id ({LAST}) is done.
+RULE 3 - NO CHAT BETWEEN IMAGES. Before each image write ONLY its id on its own line
+   (for example: {FIRST}). No comments, no descriptions.
+RULE 4 - ONE IMAGE PER ID, in the order below. One person per image unless the prompt
+   says otherwise. Never put several ids on one sheet and never make a collage.
+RULE 5 - IF ONE IMAGE FAILS, write "SKIPPED <id>" and go straight on to the next id.
+RULE 6 - IF THE SYSTEM ITSELF CUTS YOUR REPLY OFF, the last line must be only
+   "NEXT: <id>". When I send any message (even one letter), carry on from that id
+   with the same rules, without repeating finished images.
+RULE 7 - EVERY IMAGE IS NEW. Draw exactly what is described under that id. Never repeat
+   the face, clothes or pose of the image before it, unless it says SAME FACE.
+RULE 8 - When {LAST} is done, write "DONE" plus the list of any skipped ids.
+RULE 9 - Do not offer or make any archive file. Only show the images in this chat.
+###################################################################################
+
+ABOUT THE PROJECT: respectful drawings for an educational documentary called "{ABOUT}".
+The backgrounds are drawn separately. I only need CUT-OUTS. Nothing violent or graphic is
+shown. Follow the written description of each person. Do not look for or copy any photograph.
+
+STYLE REFERENCE: if I attached a picture, copy its DRAWING STYLE exactly (line, shading,
+faces, hands, level of detail). Do NOT copy its people, clothes or poses. If no picture is
+attached, follow the text below.
+
+STYLE FOR EVERY IMAGE (the same in all {N} images):
+{STYLE}
+
+NEVER: blood, injuries, weapons aimed at anyone, text, letters, numbers, logos, watermarks.
+
+FORMAT FOR EVERY IMAGE:
+Tall portrait image (2:3, 1024x1536). ONE full-body figure from the top of the head or hat to
+the soles of the shoes, nothing cropped, centred, filling about 90% of the height, with a small
+empty margin on every side. Background: ONE flat {KEY} over the whole frame. No floor, no
+ground line, no shadow on the ground, no scenery, no frame. Never use {KEYNAME} on the person or
+their clothes.
+
+VEHICLES, ANIMALS AND OBJECTS (the ids that start with V): same drawing style and same flat
+background, but a WIDE landscape image (3:2, 1536x1024). One thing only, seen exactly from the
+side, facing right, nothing cropped, no ground, no water, no people.
+
+SAME FACE: when a prompt says "SAME FACE as" another id, draw the SAME person you already drew
+for that id: same nose, eyes, face shape and build, only older or younger when it says so.
+
+==================================  THE PROMPTS  ==================================

@@ -1,0 +1,23 @@
+Create ONE YouTube thumbnail, wide 16:9 (1536x864 or larger). Make the image now, do not ask me any questions.
+
+THE ONE MESSAGE: <one sentence>
+A viewer must understand this in one second on a phone. Only TWO things are in the picture: <thing 1> and <thing 2>. Nothing else competes with them.
+
+STYLE: rich, painterly graphic-novel illustration with crisp detail and strong contrast. Not a photograph. Any person is an unnamed, drawn character.
+
+1. MAIN SUBJECT (<side>, very large, about 85% of the frame height)
+<age, face, hair, clothes, pose. One clear emotion. Looks at the viewer. Where the light comes from.>
+
+2. SECOND THING (behind, smaller and darker)
+<a simple shape that is easy to recognise>
+
+BACKGROUND: <plain and dark, or plain and bright. One glow. No crowd, no clutter.>
+
+TEXT: <language>, copied letter for letter, <position>, not over the face.
+   Line 1 (WHITE): <1 to 2 words>
+   Line 2 (YELLOW #FFDD00, about 1.5 times bigger): <1 to 2 words>
+Extra-bold, very thick font, thick black outline, soft shadow.
+
+Keep the BOTTOM-RIGHT corner (last 20% of the width, last 18% of the height) free of text. YouTube puts the video length there.
+
+DO NOT ADD: any other text, arrows, borders, logos, watermark, flags, weapons, blood or injuries.

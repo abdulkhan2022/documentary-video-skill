@@ -1,0 +1,15 @@
+{
+ "name": "",
+ "stage": "topic",
+ "title": "",
+ "question": "",
+ "promise": "",
+ "language": "en",
+ "minutes": 10,
+ "format": "16:9",
+ "fps": 30,
+ "words_per_second": 2.5,
+ "key": "green",
+ "whisper_model": "small",
+ "say_as": {}
+}

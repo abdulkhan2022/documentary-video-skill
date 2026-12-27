@@ -1,0 +1,7 @@
+{
+  "name": "documentary-video-skill",
+  "owner": { "name": "Mr omi" },
+  "plugins": [
+    { "name": "documentary-maker", "source": "./", "description": "Make a complete faceless YouTube documentary for any niche and language, step by step." }
+  ]
+}
